@@ -1,0 +1,33 @@
+name: Upstream Sync
+
+on:
+  schedule:
+    # 每小时整点自动检查并同步一次（可按需修改，例如 '0 */6 * * *' 代表每6小时）
+    - cron: '0 * * * *'
+  workflow_dispatch: # 允许在网页端手动点击立即同步
+
+permissions:
+  contents: write
+
+jobs:
+  sync_latest_from_upstream:
+    name: Sync latest commits from upstream repo
+    runs-on: ubuntu-latest
+    if: ${{ github.event.repository.fork }}
+
+    steps:
+      - name: Checkout target repo
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Sync upstream changes
+        id: sync
+        uses: aormsby/Fork-Sync-With-Upstream-Action@v3.4.1
+        with:
+          upstream_sync_repo: jackhuang978-spec/nailongbot-wiki
+          # 如果原仓库默认分支是 master 而非 main，请把下面两行的 main 改为 master
+          upstream_sync_branch: main
+          target_sync_branch: main
+          target_repo_token: ${{ secrets.GITHUB_TOKEN }}
+          test_mode: false
