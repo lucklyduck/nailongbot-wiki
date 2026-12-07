@@ -3,7 +3,7 @@ name: Upstream Sync
 on:
   schedule:
     # 每小时整点自动检查并同步一次（可按需修改，例如 '0 */6 * * *' 代表每6小时）
-    - cron: '*/15 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch: # 允许在网页端手动点击立即同步
 
 permissions:
