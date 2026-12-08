@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">创作者与共创 | 奶龙机器人 Wiki</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://nailong.nekokax.com/docs/contributors"><meta data-rh="true" property="og:locale" content="zh_Hans"><meta data-rh="true" name="docusaurus_locale" content="zh-Hans"><meta data-rh="true" name="docsearch:language" content="zh-Hans"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="创作者与共创 | 奶龙机器人 Wiki"><meta data-rh="true" name="description" content="创作者名单"><meta data-rh="true" property="og:description" content="创作者名单"><link data-rh="true" rel="icon" href="/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://nailong.nekokax.com/docs/contributors"><link data-rh="true" rel="alternate" href="https://nailong.nekokax.com/docs/contributors" hreflang="zh-Hans"><link data-rh="true" rel="alternate" href="https://nailong.nekokax.com/docs/contributors" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"下载","item":"https://nailong.nekokax.com/docs/download"},{"@type":"ListItem","position":2,"name":"创作者与共创","item":"https://nailong.nekokax.com/docs/contributors"}]}</script><link rel="stylesheet" href="/assets/css/styles.65526ebe.css">
-<script src="/assets/js/runtime~main.aad7f306.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.f790d7e0.js" defer="defer"></script>
 <script src="/assets/js/main.06ad5978.js" defer="defer"></script>
 </head>
 <body>
@@ -40,7 +40,7 @@
 <p>这里的 <code>origin</code> 是你的 Fork。若改动包含 <code>games-source/</code>、根目录文档等文件，审查后也要单独 <code>git add</code> 对应路径。不要提交依赖目录、私人配置或密钥。</p>
 <p>macOS / Linux 可在 <code>source/</code> 执行 <code>npm run build</code>，成功后回到根目录执行 <code>cp -R source/build/. site/</code>，其余 Git 步骤相同。</p>
 <p>进入自己的 GitHub 仓库，点击 <strong>Compare &amp; pull request</strong>：目标仓库选择 <code>jackhuang978-spec/nailongbot-wiki</code>，目标分支选择 <code>main</code>，来源选择自己的工作分支。说明改了什么、如何验证，页面调整附上截图。</p>
-<p>当前网站发布的是仓库中的 <strong><code>site/</code></strong>。维护者确认源码和发布文件一致后合并，GitHub 上的 <code>main</code> 更新会触发既有 Cloudflare 发布流程；你的 Fork 或未合并 PR 不会自动更新正式网站。</p>
+<p>当前网站使用仓库中的 <strong><code>site/</code></strong> 发布文件。仓库迁移后，维护者还须在 Cloudflare 控制台核对 Worker 是否已连接本仓库；连接生效后，合并到 <code>main</code> 的改动才会进入自动发布流程。Fork 或未合并的 PR 不会更新正式网站。</p>
 <p>只修一个错字，也可以在 GitHub 网页中编辑对应源码文件并提交 PR，在说明中注明“未本地构建”。由维护者补充构建并同步 <code>site/</code> 后完成发布。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="下次参与前同步最新内容">下次参与前同步最新内容<a href="#下次参与前同步最新内容" class="hash-link" aria-label="下次参与前同步最新内容的直接链接" title="下次参与前同步最新内容的直接链接" translate="no">​</a></h2>
 <p>先确保工作区没有未处理改动，再从原仓库同步：</p>

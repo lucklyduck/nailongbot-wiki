@@ -99,7 +99,7 @@ macOS / Linux 可在 `source/` 执行 `npm run build`，成功后回到根目录
 
 进入自己的 GitHub 仓库，点击 **Compare & pull request**：目标仓库选择 `jackhuang978-spec/nailongbot-wiki`，目标分支选择 `main`，来源选择自己的工作分支。说明改了什么、如何验证，页面调整附上截图。
 
-当前网站发布的是仓库中的 **`site/`**。维护者确认源码和发布文件一致后合并，GitHub 上的 `main` 更新会触发既有 Cloudflare 发布流程；你的 Fork 或未合并 PR 不会自动更新正式网站。
+当前网站使用仓库中的 **`site/`** 发布文件。仓库迁移后，维护者还须在 Cloudflare 控制台核对 Worker 是否已连接本仓库；连接生效后，合并到 `main` 的改动才会进入自动发布流程。Fork 或未合并的 PR 不会更新正式网站。
 
 只修一个错字，也可以在 GitHub 网页中编辑对应源码文件并提交 PR，在说明中注明“未本地构建”。由维护者补充构建并同步 `site/` 后完成发布。
 

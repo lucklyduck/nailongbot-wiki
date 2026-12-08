@@ -1,10 +1,11 @@
-<h1 align="center">NailongBot</h1>
+<h1 align="center">Nailongbot — 从零开始组装设计桌面陪伴机器人</h1>
 
-<p align="center">亲手组装、烧录和调试一只会说话、会走路的桌面 AI 伙伴。</p>
+<p align="center">从零件、外壳和固件开始，做一只会对话、会走路的桌面 AI 伙伴。</p>
 
 <p align="center">
   <a href="https://nailong.nekokax.com/">在线阅读</a> ·
   <a href="https://nailong.nekokax.com/docs/intro/path">学习路线</a> ·
+  <a href="https://nailong.nekokax.com/docs/intro/status">功能状态</a> ·
   <a href="https://nailong.nekokax.com/docs/assembly/print">模型下载</a> ·
   <a href="https://github.com/jackhuang978-spec/nailongbot-wiki/issues">问题反馈</a>
 </p>
@@ -17,20 +18,18 @@
 
 ## 🎯 项目介绍
 
-### 首页小游戏：奶蛙 · 奇点实验室
+奶龙机器人是 **知造 ZhiForge（catnipent）** 团队在 2026 知乎黑客松 · 校园新锐季「社交灵魂局」赛道制作的桌面 AI 伙伴。它以开源的 **小智 AI Otto 双足机器人**为基础：ESP32-S3 连接圆屏、麦克风、喇叭和四个舵机，奶龙外壳包住机器人本体，xiaozhi.me 提供语音对话与角色配置。
 
-点击首页机器人旁的“点一下试试”，可在首页展开 AI 模型训练小游戏；点击“返回 Wiki”恢复介绍。进度保存在浏览器本地，游戏按需加载，音效默认关闭。
+这份 Wiki 按 **备料 → 打印与组装 → IDE 入门 → 烧录 → 调试 → 绑定后台 → 二次开发** 的顺序，记录从零件到可对话、可运动作品的过程。仓库包含九章课程、网站源码、样机照片与演示视频，以及 **8 个 STL 和 1 个 3MF** 结构件文件。
 
-- [直接试玩](https://nailong.nekokax.com/games/naiwa-lab/index.html)
-- [游戏源码与说明](games-source/naiwa-lab/README.md) · [玩法数值](games-source/naiwa-lab/docs/GAME_DESIGN.md) · [素材来源](games-source/naiwa-lab/THIRD_PARTY_NOTICES.md)
-- 在 `source/` 执行 `npm run build` 时，会先重建游戏并同步静态文件。按原发布流程将 `source/build/` 同步到 `site/` 后一起提交。
-- 首页接入组件位于 `source/src/components/NaiwaLab/`，入口复用现有 Wiki 机器人标志；游戏使用同源 iframe 隔离样式。
+### 先选固件路线
 
-奶龙机器人实战课围绕一台基于 **ESP32-S3 与小智 AI Otto** 的桌面机器人展开。你可以跟着教程认识零部件、打印外壳、完成组装，再进行固件烧录、配网、舵机校准和语音交互配置。有开发基础的同学，还可以继续添加动作、修改表情和唤醒词，尝试通过 MCP 让大模型调用机器人的功能。
+| 路线 | 适合做什么 | 使用前先看 |
+| --- | --- | --- |
+| 官方小智 AI Otto 固件 | 先完成组装、烧录、配网、对话和基础动作 | [官方固件烧录](https://nailong.nekokax.com/docs/flash/online) |
+| 奶龙定制固件 NaiFirmware | 尝试“你好奶龙”唤醒、彩色场景图、本地笑声与动作开发 | [功能状态](https://nailong.nekokax.com/docs/intro/status) · [源码编译](https://nailong.nekokax.com/docs/flash/build) |
 
-课程记录的实物作品由 **知造 ZhiForge（catnipent）** 团队在 2026 知乎黑客松 · 校园新锐季制作。团队在 Otto 双足机器人的基础上加入奶龙 / 看山造型外壳，当前教程采用 NaiFirmware（基础版本 2.4.2），介绍“你好奶龙”唤醒、彩色场景图、本地 5 秒笑声和动作开发；历史样机与当前源码的功能以教程说明为准。
-
-本仓库提供课程文档、网站源码、图片和演示视频，以及完整结构件模型（8 个 STL 与 1 个 3MF 参考工程）。课程目前有 **9 个章节、49 篇文档**，你可以按学习路线完成一台机器人，也可以按问题查阅组装、烧录和调试页面。
+两条路线的烧录包和资源不能混用；网页在线烧录入口目前提供的是官方固件。NaiFirmware 的公开源码、已验证范围和待实测功能见[功能状态](https://nailong.nekokax.com/docs/intro/status)。
 
 ### 适合谁学习
 
@@ -38,7 +37,7 @@
 - **对智能硬件和 AI 交互感兴趣的同学**：了解语音、屏幕、舵机与对话后台如何配合。
 - **希望继续改造机器人的开发者**：具备一些 C++ 和 Git 基础后，进入固件与 MCP 二次开发。
 
-具体前置要求见[学前须知](https://nailong.nekokax.com/docs/intro/path)。课程提供配套零部件套装，清单和工具要求见[物料与工具](https://nailong.nekokax.com/docs/assembly/prepare)。
+具体前置要求见[学前须知](https://nailong.nekokax.com/docs/intro/path)。可以选择套件路线或自行购买元件并焊板；清单和工具要求见[物料与工具](https://nailong.nekokax.com/docs/assembly/prepare)。
 
 ## ✨ 教程亮点
 
@@ -117,6 +116,10 @@
 | Task 5 · 增加新本领 | 选做动作、表情、声音或 MCP 扩展 | 完成并验证一项自己的修改 |
 
 步骤与验收说明见[完整学习路线](https://nailong.nekokax.com/docs/intro/path)。
+
+## 🎮 首页互动
+
+Wiki 首页还有“奶蛙 · 奇点实验室”小游戏：[直接试玩](https://nailong.nekokax.com/games/naiwa-lab/index.html) · [游戏源码与说明](games-source/naiwa-lab/README.md) · [素材来源](games-source/naiwa-lab/THIRD_PARTY_NOTICES.md)。游戏进度保存在浏览器本地。
 
 ## 🗺️ 已提供内容与下一步规划
 
