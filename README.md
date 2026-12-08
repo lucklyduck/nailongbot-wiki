@@ -162,6 +162,7 @@ npm run serve
 ```text
 nailongbot-wiki/
 ├── README.md                  # 项目与课程入口
+├── wrangler.jsonc             # Cloudflare Worker 名称与静态资源目录
 ├── source/
 │   ├── docs/                  # 九章课程正文
 │   ├── src/                   # 首页、组件和样式
@@ -173,6 +174,8 @@ nailongbot-wiki/
 ```
 
 线上网站由 Cloudflare Workers 托管。仓库迁移后，须在 Cloudflare 控制台核对 Worker 的 Git 仓库连接是否已切到本仓库；未切换前，推送此仓库不会更新线上网站。修改 `source/` 后，请先构建并检查结果，再将 `source/build/` 中的内容同步到 `site/`，随源码一起提交，保持阅读站与课程正文一致。`node_modules/` 和 `source/build/` 不需要提交。
+
+现有 Worker 名为 `nailongbot-wiki`。连接本仓库时使用 `main` 分支、仓库根目录 `/`、空构建命令与 `npx wrangler deploy` 部署命令；`wrangler.jsonc` 会把 `site/` 作为静态资源发布。连接前后请在 Cloudflare 的部署记录中核对提交，再检查线上页面。
 
 ## 🤝 如何贡献
 
