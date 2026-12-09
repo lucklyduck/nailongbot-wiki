@@ -10,6 +10,6 @@
 | [ottodiy.tech](https://ottodiy.tech/) | 部分组装与焊接资料来源 |
 | [MakerWorld](https://makerworld.com.cn/) | 部分历史示意图来源，具体见页面图注 |
 
-站点的历史实拍、渲染图、截图与示意图可能有不同作者，具体来源见页面图注和[资料整理](source/sources.md)。如发现来源或授权标注不准确，请在[仓库 Issue](https://github.com/jackhuang978-spec/nailongbot-wiki/issues)中说明文件路径与原始出处。
+站点的历史实拍、渲染图、截图与示意图可能有不同作者，具体来源见页面图注和[资料整理](source/sources.md)。如发现来源或授权标注不准确，请在[仓库 Issue](https://github.com/datawhalechina/nailongbot-wiki/issues)中说明文件路径与原始出处。
 
 本仓库没有纳入上游固件和 PCB 原工程副本。教程涉及的奶龙固件源码见[NaiLongFirmware](https://github.com/cccatnipent/NaiLongFirmware)，以该仓库的授权为准。

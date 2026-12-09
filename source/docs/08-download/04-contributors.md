@@ -19,7 +19,7 @@ sidebar_label: 创作者与共创
 
 欢迎一起完善 NailongBotWiki。文档、装配记录、照片、设计和代码都是贡献。新增署名时，请提供希望公开的昵称、具体贡献和个人链接（可选），由维护者核对后加入。
 
-[查看 GitHub 提交贡献者](https://github.com/jackhuang978-spec/nailongbot-wiki/graphs/contributors) · [项目仓库](https://github.com/jackhuang978-spec/nailongbot-wiki) · [首页交流群](/)
+[查看 GitHub 提交贡献者](https://github.com/datawhalechina/nailongbot-wiki/graphs/contributors) · [项目仓库](https://github.com/datawhalechina/nailongbot-wiki) · [首页交流群](/)
 
 GitHub 的贡献者统计主要反映代码提交，不等同于完整创作者名单；未通过 Git 提交的贡献也可以在本页署名。
 
@@ -30,7 +30,7 @@ GitHub 的贡献者统计主要反映代码提交，不等同于完整创作者�
 - 改善手机排版、导航和其他阅读体验。
 - 完善 Catnip Forge 教程、MCP 示例或互动作品。
 
-只想反馈问题，可以直接 [提交 Issue](https://github.com/jackhuang978-spec/nailongbot-wiki/issues/new)。附上页面链接、问题描述和截图即可；涉及设备时，再说明主板与固件版本。
+只想反馈问题，可以直接 [提交 Issue](https://github.com/datawhalechina/nailongbot-wiki/issues/new)。附上页面链接、问题描述和截图即可；涉及设备时，再说明主板与固件版本。
 
 ## 先分清 Fork、Clone 和 Pull
 
@@ -45,12 +45,12 @@ GitHub 的贡献者统计主要反映代码提交，不等同于完整创作者�
 
 ## 第一次拉取项目
 
-安装 Git 与 Node.js（项目要求 Node.js 20 或以上；现有环境使用 Node.js 24）。先在 [仓库页面](https://github.com/jackhuang978-spec/nailongbot-wiki) 点击 **Fork**，然后把下面的 `YOUR_USERNAME` 替换成自己的 GitHub 用户名。
+安装 Git 与 Node.js（项目要求 Node.js 20 或以上；现有环境使用 Node.js 24）。先在 [仓库页面](https://github.com/datawhalechina/nailongbot-wiki) 点击 **Fork**，然后把下面的 `YOUR_USERNAME` 替换成自己的 GitHub 用户名。
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/nailongbot-wiki.git
 cd nailongbot-wiki
-git remote add upstream https://github.com/jackhuang978-spec/nailongbot-wiki.git
+git remote add upstream https://github.com/datawhalechina/nailongbot-wiki.git
 git switch -c docs/my-improvement
 cd source
 npm ci
@@ -97,7 +97,7 @@ git push -u origin docs/my-improvement
 
 macOS / Linux 可在 `source/` 执行 `npm run build`，成功后回到根目录执行 `cp -R source/build/. site/`，其余 Git 步骤相同。
 
-进入自己的 GitHub 仓库，点击 **Compare & pull request**：目标仓库选择 `jackhuang978-spec/nailongbot-wiki`，目标分支选择 `main`，来源选择自己的工作分支。说明改了什么、如何验证，页面调整附上截图。
+进入自己的 GitHub 仓库，点击 **Compare & pull request**：目标仓库选择 `datawhalechina/nailongbot-wiki`，目标分支选择 `main`，来源选择自己的工作分支。说明改了什么、如何验证，页面调整附上截图。
 
 当前网站使用仓库中的 **`site/`** 发布文件。仓库迁移后，维护者还须在 Cloudflare 控制台核对 Worker 是否已连接本仓库；连接生效后，合并到 `main` 的改动才会进入自动发布流程。Fork 或未合并的 PR 不会更新正式网站。
 

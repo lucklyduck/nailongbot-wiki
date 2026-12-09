@@ -7,7 +7,7 @@
   <a href="https://nailong.nekokax.com/docs/intro/path">学习路线</a> ·
   <a href="https://nailong.nekokax.com/docs/intro/status">功能状态</a> ·
   <a href="https://nailong.nekokax.com/docs/assembly/print">模型下载</a> ·
-  <a href="https://github.com/jackhuang978-spec/nailongbot-wiki/issues">问题反馈</a>
+  <a href="https://github.com/datawhalechina/nailongbot-wiki/issues">问题反馈</a>
 </p>
 
 <p align="center">
@@ -144,7 +144,7 @@ Wiki 首页还有“奶蛙 · 奇点实验室”小游戏：[直接试玩](https
 只阅读课程可以直接打开[在线 Wiki](https://nailong.nekokax.com/)。修改文档或 UI 时，先准备 **Node.js 20 或以上版本**；当前网站已在 Node.js 24 下构建通过。
 
 ```bash
-git clone https://github.com/jackhuang978-spec/nailongbot-wiki.git
+git clone https://github.com/datawhalechina/nailongbot-wiki.git
 cd nailongbot-wiki/source
 npm ci
 npm run start
@@ -187,7 +187,7 @@ nailongbot-wiki/
 | Howtion0 | 技术方案 |
 | Spida、李浩远、猫猫草、mean179、李鑫浩、致远Lyu | 项目共创 |
 
-欢迎通过 [Issue](https://github.com/jackhuang978-spec/nailongbot-wiki/issues) 或 [Pull Request](https://github.com/jackhuang978-spec/nailongbot-wiki/pulls) 参与：
+欢迎通过 [Issue](https://github.com/datawhalechina/nailongbot-wiki/issues) 或 [Pull Request](https://github.com/datawhalechina/nailongbot-wiki/pulls) 参与：
 
 - **修正文档**：错别字、失效链接、步骤遗漏、图片或参数说明。
 - **反馈实际问题**：说明所用主板、固件版本、操作步骤，附上日志或照片。
